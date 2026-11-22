@@ -7,7 +7,7 @@
 - id: gromov-wasserstein
   title: "Bregman Splitting and Multiplier Methods for the Discrete Gromov–Wasserstein Problem"
   authors: "**Y. Xu**, S. Ma"
-  status: "manuscript under preparation"
+  status: "in preparation for submission; draft available upon request"
   tags: [Gromov-Wasserstein, first order method, GPU, nonconvex optimization]
   image: gw-shadow-steps.svg
   image_alt: "The run alternates between the row- and column-feasible sets; each plan projects along a fiber to its shadow on their intersection"
