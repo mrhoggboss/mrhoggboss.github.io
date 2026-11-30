@@ -13,7 +13,7 @@
   image_alt: "The run alternates between the row- and column-feasible sets; each plan projects along a fiber to its shadow on their intersection"
 
 - id: method-of-multipliers
-  title: "(γ,φ)-MadNCL: A GPU-friendly General-kernel Algorithm NCL for Large-Scale, Degenerate Nonlinear Programming"
+  title: "A GPU-compatible General-Kernel Algorithm NCL for Large-Scale, Degenerate Nonlinear Programming"
   authors: "**Y. Xu**, S. Shin"
   status: "manuscript under preparation"
   tags: [nonconvex optimization, GPU, augmented Lagrangian]
