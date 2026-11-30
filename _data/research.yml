@@ -1,7 +1,7 @@
 # Entries in the Research section of the About page, rendered in this order.
 #   authors, status: Markdown (wrap your own name in ** ** to bold it)
 #   image:           file in /images/research/, shown centered in a 300x150 box
-#   links:           type picks the pill color: arxiv, code, pdf, openreview, doi
+#   links:           type picks the pill color: arxiv, code, pdf, openreview, doi, blog
 #   id:              anchor for links like /#bregman-douglas-rachford
 
 - id: gromov-wasserstein
@@ -51,6 +51,7 @@
   image_alt: "Optimal transport plan linking the task statements of Web Developers in O*NET 2017 and 2024"
   links:
     - {label: extended abstract, type: pdf, url: "/files/Occupation_Translator_extended_abs.pdf"}
+    - {label: blog, type: blog, url: "/occupation-translator/"}
 
 - id: bivirus-sis
   title: "Networked Competitive Bivirus SIS Model: Analysis of the Discrete-Time Case"

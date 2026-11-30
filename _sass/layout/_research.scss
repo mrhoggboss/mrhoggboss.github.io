@@ -94,3 +94,7 @@
 .research-pill--pdf        { background: #5b8fd6; }
 .research-pill--openreview { background: #5b6abf; }
 .research-pill--doi        { background: #2f8f83; }
+.research-pill--blog       { background: #4b5563; }
+
+/* the slate blog pill would vanish into the dark theme's gray background */
+html[data-theme="dark"] .research-pill--blog { background: #6b7280; }

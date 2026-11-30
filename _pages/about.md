@@ -24,6 +24,8 @@ publications
 
 news
 ------
+**November 29th, 2026** My [blog post about translating occupations across taxonomies](/occupation-translator/) is up!
+
 **October 5th, 2026** My work [GPU-Accelerated Bregman Douglas–Rachford Splitting for Discrete Optimal Transport](https://arxiv.org/abs/2610.04715) is now available as a preprint on arXiv!
 
 **September 17th, 2026** My [blog post about my experience growing up as an East Asian](/posts/2026/09/east-asia-and-i/) is up!
