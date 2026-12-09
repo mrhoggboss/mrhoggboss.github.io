@@ -24,6 +24,8 @@ publications
 
 news
 ------
+**December 4th, 2026** I gave a talk on differentiable MPC on the GPU for [the first iteration of MECH 609](https://courses.rice.edu/courses/courses/!SWKSCAT.cat?p_action=COURSE&p_term=202710&p_crn=16577) at Rice! [slides](/files/MECH_609_slides.pdf)
+
 **November 29th, 2026** My [blog post about translating occupations across taxonomies](/occupation-translator/) is up!
 
 **October 5th, 2026** My work [GPU-Accelerated Bregman Douglas–Rachford Splitting for Discrete Optimal Transport](https://arxiv.org/abs/2610.04715) is now available as a preprint on arXiv!
